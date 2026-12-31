@@ -4,9 +4,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=1000&color=FF4D4D&center=true&vCenter=true&width=760&lines=%E6%84%9F%E5%8F%97%E7%97%9B%E8%8B%A6%E5%90%A7%EF%BC%8C%E6%80%9D%E8%80%83%E7%97%9B%E8%8B%A6%E5%90%A7%EF%BC%8C%E6%8E%A5%E5%8F%97%E7%97%9B%E8%8B%A6%E5%90%A7%EF%BC%8C%E4%BA%86%E8%A7%A3%E7%97%9B%E8%8B%A6%E5%90%A7;%E8%89%BA%E6%9C%AF%E5%B0%B1%E6%98%AF%E7%88%86%E7%82%B8%EF%BC%81;%E5%8E%9F%E8%B0%85%E6%88%91%EF%BC%8C%E4%BD%90%E5%8A%A9%EF%BC%8C%E8%BF%99%E6%98%AF%E6%9C%80%E5%90%8E%E4%B8%80%E6%AC%A1%E4%BA%86;%E6%88%91%E8%B0%81%E4%B9%9F%E4%B8%8D%E6%98%AF%EF%BC%8C%E4%B9%9F%E4%B8%8D%E6%83%B3%E6%88%90%E4%B8%BA%E4%BB%BB%E4%BD%95%E4%BA%BA" alt="Akatsuki quotes"/>
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/%E6%99%93-AKATSUKI-c8102e?style=flat-square" alt="Akatsuki"/>
+  <img src="https://img.shields.io/github/followers/uan7?style=flat-square&color=c8102e&label=Followers" alt="Followers"/>
+  <img src="https://komarev.com/ghpvc/?username=uan7&style=flat-square&color=c8102e&label=Views" alt="Views"/>
+</p>
 
-<div align="center">
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 ### ☁️ 每日一言 · 晓
 
@@ -16,11 +20,31 @@
 > —— 佩恩
 <!-- DAILY_QUOTE_END -->
 
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
+
 </div>
+
+### 🥷 忍者档案 · PROFILE
+
+```yaml
+name: UU
+alias: uan7
+organization: 晓 · Akatsuki
+ring: ☁️ 红云
+level: 影级自动化忍者
+status: 执行任务中
+mission: 把重复劳动全部脚本化
+skills: [Python, JavaScript, AI Skills, Automation]
+motto: 能自动化的，绝不手动
+```
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0000,50:7f0000,100:cc0000&height=70&section=header&animation=fadeIn" width="100%"/>
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
+
+<img src="./assets/chakra.svg" width="86%" alt="Chakra"/>
+
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 ### ☁️ 晓 · 成员名录
 
@@ -37,7 +61,9 @@
 | 三 | 飞段 | 三台 | 邪神大人！ |
 | 玄 | 绝 | 玄武 | 妈妈…… |
 
-<img src="https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif" width="560" alt="Itachi"/>
+<img src="https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif" width="560" alt="Akatsuki"/>
+
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 ### 📊 GitHub Stats
 
@@ -45,17 +71,37 @@
 <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uan7&theme=radical" alt="Repos per language"/>
 <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uan7&theme=radical" alt="Most commit language"/>
 
+### 🐍 贡献蛇 · SNAKE
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uan7/uan7/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/uan7/uan7/output/github-contribution-grid-snake.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/uan7/uan7/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
+
+### ☁️ 三个小坚持
+
+| 🤖 自动化 | 🧠 AI 技能 | 🌙 每日一言 |
+|:---:|:---:|:---:|
+| 能自动化的绝不手动 | 持续迭代技能库 | 晓组织语录每天轮换 |
+
 </div>
 
-### 🎯 Currently
+<details>
+<summary>☁️ 展开晓组织语录库</summary>
 
-```text
-☁️  Organization   Akatsuki · 晓
-🔭  Building       personal AI skills & workflows
-⚙️  Running        automation tasks & scheduled jobs
-🌱  Learning       AI agents, prompt engineering
-⚡  Motto          能自动化的，绝不手动
-```
+- 「感受痛苦吧，思考痛苦吧，接受痛苦吧，了解痛苦吧。」—— 佩恩
+- 「艺术就是爆炸！」—— 迪达拉
+- 「原谅我，佐助，这是最后一次了。」—— 宇智波鼬
+- 「我谁也不是，也不想成为任何人。」—— 宇智波带土
+- 「永恒的美才是艺术。」—— 赤砂之蝎
+- 「钱是不会背叛人的。」—— 角都
+- 「他是黑暗中的光明。」—— 小南
+- 「不了解痛苦的人，是无法了解真正的和平的。」—— 佩恩
+
+</details>
 
 <div align="center">
 
