@@ -37,7 +37,7 @@
 | 三 | 飞段 | 三台 | 邪神大人！ |
 | 玄 | 绝 | 玄武 | 妈妈…… |
 
-<img src="https://giffiles.alphacoders.com/140/14015.gif" width="560" alt="Itachi"/>
+<img src="https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif" width="560" alt="Itachi"/>
 
 ### 📊 GitHub Stats
 
