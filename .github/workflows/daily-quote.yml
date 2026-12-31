@@ -9,14 +9,14 @@ permissions:
   contents: write
 
 jobs:
-  update-quote:
+  update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Rotate daily quote
+      - name: Rotate quote card and gif
         run: |
           python3 - <<'PY'
-          import datetime, pathlib, re
+          import datetime, re, pathlib
           quotes = [
               ("感受痛苦吧，思考痛苦吧，接受痛苦吧，了解痛苦吧。", "佩恩"),
               ("艺术就是爆炸！", "迪达拉"),
@@ -27,17 +27,46 @@ jobs:
               ("他是黑暗中的光明。", "小南"),
               ("不了解痛苦的人，是无法了解真正的和平的。", "佩恩"),
           ]
-          q, a = quotes[datetime.date.today().timetuple().tm_yday % len(quotes)]
-          block = f"<!-- DAILY_QUOTE_START -->\n> **「{q}」**\n>\n> —— {a}\n<!-- DAILY_QUOTE_END -->"
+          gifs = [
+              "https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif",
+              "https://media1.tenor.com/m/T9rXVL-0aXEAAAAC/akatsuki.gif",
+              "https://media1.tenor.com/m/dLFbAjm95n0AAAAC/uchicha-itachi-akatsuki.gif",
+              "https://giffiles.alphacoders.com/220/220062.gif",
+              "https://gifdb.com/images/file/itachi-gif-7822hqjwavp6mats.gif",
+          ]
+          day = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).timetuple().tm_yday
+          q, who = quotes[day % len(quotes)]
+          gif = gifs[day % len(gifs)]
+          lines = [q[i:i+18] for i in range(0, len(q), 18)]
+          tspans = "".join(f'<tspan x="500" dy="{0 if i == 0 else 52}">{l}</tspan>' for i, l in enumerate(lines))
+          y = 118 - (len(lines) - 1) * 26
+          uy = y + (len(lines) - 1) * 52 + 26
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 240" width="1000" height="240">
+          <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#e11d2e"><animate attributeName="stop-color" values="#e11d2e;#ffd700;#ffffff;#e11d2e" dur="6s" repeatCount="indefinite"/></stop>
+          <stop offset=".5" stop-color="#ffffff"><animate attributeName="stop-color" values="#ffffff;#e11d2e;#ffd700;#ffffff" dur="6s" repeatCount="indefinite"/></stop>
+          <stop offset="1" stop-color="#ffd700"><animate attributeName="stop-color" values="#ffd700;#ffffff;#e11d2e;#ffd700" dur="6s" repeatCount="indefinite"/></stop>
+          </linearGradient>
+          <style>.float{{animation:float 4s ease-in-out infinite}}@keyframes float{{0%,100%{{transform:translateY(0)}}50%{{transform:translateY(-8px)}}}}
+          .line{{stroke-dasharray:560;stroke-dashoffset:560;animation:draw 2.4s ease-out forwards}}@keyframes draw{{to{{stroke-dashoffset:0}}}}</style></defs>
+          <g class="float" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+          <text x="500" y="36" font-size="20" letter-spacing="8" fill="#ff9aa2">☁️ 每日一言 · 晓</text>
+          <text x="500" y="{y}" font-size="38" font-weight="800" fill="url(#g)">{tspans}</text>
+          <line class="line" x1="220" y1="{uy}" x2="780" y2="{uy}" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+          <text x="500" y="222" font-size="22" fill="#ffb3b3">—— {who}</text>
+          </g></svg>'''
+          pathlib.Path("assets").mkdir(exist_ok=True)
+          pathlib.Path("assets/daily-quote.svg").write_text(svg, encoding="utf-8")
           p = pathlib.Path("README.md")
-          text = p.read_text(encoding="utf-8")
-          text = re.sub(r"<!-- DAILY_QUOTE_START -->.*?<!-- DAILY_QUOTE_END -->", block, text, flags=re.S)
-          p.write_text(text, encoding="utf-8")
+          c = p.read_text(encoding="utf-8")
+          c = re.sub(r"<!-- DAILY_GIF_START -->.*?<!-- DAILY_GIF_END -->",
+                     f'<!-- DAILY_GIF_START -->\n<img src="{gif}" width="560" alt="Akatsuki"/>\n<!-- DAILY_GIF_END -->', c, flags=re.S)
+          p.write_text(c, encoding="utf-8")
           PY
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md
-          git diff --cached --quiet || git commit -m "chore: daily Akatsuki quote"
+          git add README.md assets/daily-quote.svg
+          git diff --cached --quiet || git commit -m "chore: daily Akatsuki quote card and gif"
           git push
