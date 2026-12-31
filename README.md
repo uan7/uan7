@@ -61,15 +61,12 @@ motto: 能自动化的，绝不手动
 | 三 | 飞段 | 三台 | 邪神大人！ |
 | 玄 | 绝 | 玄武 | 妈妈…… |
 
+<!-- DAILY_GIF_START -->
 <img src="https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif" width="560" alt="Akatsuki"/>
+<!-- DAILY_GIF_END -->
 
 <img src="./assets/divider.svg" width="100%" alt="divider"/>
 
-### 📊 GitHub Stats
-
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uan7&theme=radical" alt="GitHub stats"/>
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uan7&theme=radical" alt="Repos per language"/>
-<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uan7&theme=radical" alt="Most commit language"/>
 
 ### 🐍 贡献蛇 · SNAKE
 
