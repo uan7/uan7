@@ -43,9 +43,14 @@
 
 <div align="center">
 
-<a href="https://github.com/uan7/home">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=uan7&repo=home&theme=tokyonight&hide_border=true" alt="home repo"/>
-</a>
+### 🏠 [uan7/home](https://github.com/uan7/home)
+
+<p>
+  <img src="https://img.shields.io/github/stars/uan7/home?style=for-the-badge&color=yellow&label=Stars" alt="home stars"/>
+  <img src="https://img.shields.io/github/forks/uan7/home?style=for-the-badge&color=58A6FF&label=Forks" alt="home forks"/>
+  <img src="https://img.shields.io/github/languages/top/uan7/home?style=for-the-badge&color=3776AB&label=Language" alt="home language"/>
+  <img src="https://img.shields.io/github/last-commit/uan7/home?style=for-the-badge&color=ff69b4&label=Last%20Commit" alt="home last commit"/>
+</p>
 
 </div>
 
@@ -53,14 +58,16 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=uan7&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=uan7&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=uan7&theme=tokyonight" width="100%" alt="Profile details"/>
+
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uan7&theme=tokyonight" alt="GitHub stats"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uan7&theme=tokyonight" alt="Repos per language"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uan7&theme=tokyonight" alt="Most commit language"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=uan7&theme=tokyonight&utcOffset=8" alt="Productive time"/>
 
 <img src="https://streak-stats.demolab.com?user=uan7&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=uan7&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=uan7&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" alt="Trophies"/>
 
 </div>
 
