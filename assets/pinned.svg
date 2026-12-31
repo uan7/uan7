@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16040b"/><stop offset="1" stop-color="#2b050d"/></linearGradient>
+<g id="cloud"><path d="M-34 9 C-46 9 -52 1 -47 -7 C-43 -14 -34 -15 -29 -10 C-27 -21 -15 -27 -7 -22 C-1 -30 12 -30 17 -21 C27 -24 36 -17 34 -8 C44 -6 47 4 40 9 C33 14 20 12 11 14 L-18 14 C-25 12 -29 9 -34 9 Z" fill="#c8102e" stroke="#f5e9e2" stroke-width="3" stroke-linejoin="round"/></g>
+<style>.f{animation:f 1.2s ease-out both}.f2{animation:f 1.2s .15s ease-out both}.f3{animation:f 1.2s .3s ease-out both}.f4{animation:f 1.2s .45s ease-out both}@keyframes f{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}</style></defs>
+<rect width="1000" height="360" rx="18" fill="url(#bg)"/>
+<text x="500" y="52" text-anchor="middle" font-family="'Segoe UI',sans-serif" font-size="30" font-weight="800" fill="#fff">📌 置顶任务 · PINNED MISSIONS</text>
+<g font-family="'Segoe UI',sans-serif">
+<g class="f"><rect x="40" y="82" width="440" height="112" rx="14" fill="#1d0710" stroke="#c8102e" stroke-width="2"/><use href="#cloud" transform="translate(92,122) scale(.8)"/><text x="150" y="128" font-size="30" font-weight="800" fill="#fff">home</text><text x="64" y="166" font-size="19" fill="#ffb3b3">⭐ 17　🍴 3　● Python</text></g>
+<g class="f2"><rect x="520" y="82" width="440" height="112" rx="14" fill="#1d0710" stroke="#7f1d2d" stroke-width="2"/><use href="#cloud" transform="translate(572,122) scale(.8)"/><text x="630" y="128" font-size="30" font-weight="800" fill="#fff">sn</text><text x="544" y="166" font-size="19" fill="#ffb3b3">● Python</text></g>
+<g class="f3"><rect x="40" y="218" width="440" height="112" rx="14" fill="#1d0710" stroke="#7f1d2d" stroke-width="2"/><use href="#cloud" transform="translate(92,258) scale(.8)"/><text x="150" y="264" font-size="30" font-weight="800" fill="#fff">Blm</text><text x="64" y="302" font-size="19" fill="#ffb3b3">● JavaScript</text></g>
+<g class="f4"><rect x="520" y="218" width="440" height="112" rx="14" fill="#1d0710" stroke="#7f1d2d" stroke-width="2"/><use href="#cloud" transform="translate(572,258) scale(.8)"/><text x="630" y="264" font-size="30" font-weight="800" fill="#fff">jdlogin</text><text x="544" y="302" font-size="19" fill="#ffb3b3">● JavaScript</text></g>
+</g></svg>
