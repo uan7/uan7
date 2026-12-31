@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12030a"/><stop offset=".55" stop-color="#2b050d"/><stop offset="1" stop-color="#0a0a0f"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".5" cy=".45" r=".65">
+      <stop offset="0" stop-color="#ff6b5e"/><stop offset=".55" stop-color="#e01e26"/><stop offset="1" stop-color="#8f0f1a"/>
+    </radialGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff2e2e" stop-opacity=".55"/><stop offset="1" stop-color="#ff2e2e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".5" stop-color="#ffd7d7"/><stop offset="1" stop-color="#ff4d4d"/>
+    </linearGradient>
+    <g id="cloud">
+      <path d="M-70 18 C-95 18 -108 2 -98 -14 C-90 -28 -72 -30 -62 -20 C-58 -42 -34 -54 -16 -44 C-4 -60 24 -60 34 -42 C54 -48 72 -34 68 -16 C88 -12 94 8 80 18 C66 28 40 24 22 28 L-38 28 C-52 24 -60 18 -70 18 Z"
+        fill="#c8102e" stroke="#f5e9e2" stroke-width="5" stroke-linejoin="round"/>
+    </g>
+    <style>
+      .drift1{animation:d1 26s ease-in-out infinite alternate}
+      .drift2{animation:d2 34s ease-in-out infinite alternate}
+      .drift3{animation:d1 20s ease-in-out infinite alternate-reverse}
+      @keyframes d1{from{transform:translateX(-36px)}to{transform:translateX(46px)}}
+      @keyframes d2{from{transform:translateX(30px)}to{transform:translateX(-44px)}}
+      .pulse{animation:p 5s ease-in-out infinite;transform-origin:600px 168px}
+      @keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
+      .tw{animation:t 3.2s ease-in-out infinite}
+      .tw2{animation:t 4.4s ease-in-out infinite reverse}
+      @keyframes t{0%,100%{opacity:.25}50%{opacity:1}}
+      .fade{animation:f 1.6s ease-out both}
+      @keyframes f{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+    </style>
+  </defs>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g fill="#fff">
+    <circle class="tw" cx="90" cy="60" r="2.4"/><circle class="tw2" cx="220" cy="120" r="1.8"/>
+    <circle class="tw" cx="360" cy="48" r="2"/><circle class="tw2" cx="860" cy="56" r="2.2"/>
+    <circle class="tw" cx="1010" cy="110" r="1.7"/><circle class="tw2" cx="1120" cy="52" r="2.4"/>
+    <circle class="tw" cx="150" cy="210" r="1.6"/><circle class="tw2" cx="1060" cy="220" r="1.8"/>
+  </g>
+  <circle cx="600" cy="168" r="190" fill="url(#glow)"/>
+  <g class="pulse">
+    <circle cx="600" cy="168" r="118" fill="url(#moon)"/>
+    <circle cx="562" cy="132" r="16" fill="#b3121f" opacity=".55"/>
+    <circle cx="642" cy="196" r="22" fill="#b3121f" opacity=".45"/>
+    <circle cx="618" cy="112" r="10" fill="#b3121f" opacity=".5"/>
+  </g>
+  <g class="drift1" opacity=".95"><use href="#cloud" transform="translate(185,108) scale(1.05)"/></g>
+  <g class="drift2" opacity=".9"><use href="#cloud" transform="translate(1015,92) scale(.9)"/></g>
+  <g class="drift3" opacity=".75"><use href="#cloud" transform="translate(300,268) scale(.62)"/></g>
+  <g class="drift2" opacity=".75"><use href="#cloud" transform="translate(920,262) scale(.66)"/></g>
+  <path d="M0 420 L0 372 Q300 332 600 366 T1200 356 L1200 420 Z" fill="#050508"/>
+  <g class="fade" text-anchor="middle" font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    <text x="600" y="330" font-size="72" font-weight="800" letter-spacing="10" fill="url(#title)">UU</text>
+    <text x="600" y="368" font-size="21" letter-spacing="8" fill="#ffb3b3">晓 · AKATSUKI</text>
+  </g>
+</svg>
