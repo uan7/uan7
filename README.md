@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%2C%20I%27m%20UU%20👋&fontSize=56&fontAlignY=38&desc=Automation%20%7C%20AI%20Skills%20%7C%20Scripts&descAlignY=58&descSize=20&animation=fadeIn" width="100%"/>
 
 <a href="https://github.com/uan7">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Python+%26+JavaScript+Automation;Qinglong+Panel+Scripts;Building+Personal+AI+Skills;Automate+Everything+Repetitive" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Python+%26+JavaScript+Automation;AI+Agents+%26+Workflows;Building+Personal+AI+Skills;Automate+Everything+Repetitive" alt="Typing SVG"/>
 </a>
 
 <p>
@@ -17,7 +17,7 @@
 ## 🚀 About Me
 
 - 🤖 折腾 **AI 技能（Skills）** 与智能工作流，把重复劳动交给自动化
-- 🐉 玩 **青龙面板** 脚本与定时任务，Python / JavaScript 双修
+- ⚙️ 自动化脚本与定时任务，Python / JavaScript 双修
 - 🛠️ 喜欢把日常琐事脚本化：签到、监控、通知、数据汇总
 - 📦 私有仓库里存着自用 AI 技能库，持续迭代中
 - 💡 信条：**能自动化的，绝不手动**
@@ -57,7 +57,7 @@
 
 ```text
 🔭  Building   personal AI skills & workflows
-🐉  Running    Qinglong panel automation tasks
+⚙️  Running    automation tasks & scheduled jobs
 🌱  Learning   AI agents, prompt engineering
 ⚡  Fun fact   If it repeats twice, it gets a script
 ```
