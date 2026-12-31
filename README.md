@@ -17,3 +17,50 @@
 <!-- DAILY_QUOTE_END -->
 
 </div>
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0000,50:7f0000,100:cc0000&height=70&section=header&animation=fadeIn" width="100%"/>
+
+### ☁️ 晓 · 成员名录
+
+| 戒指 | 成员 | 代号 | 语录 |
+|:---:|:---:|:---:|---|
+| 零 | 佩恩 | 零葬 | 感受痛苦，了解痛苦，然后超越痛苦 |
+| 青 | 迪达拉 | 青 | 艺术就是爆炸！ |
+| 朱 | 宇智波鼬 | 朱雀 | 原谅我，佐助，这是最后一次了 |
+| 玉 | 宇智波带土 | 玉女 | 我谁也不是 |
+| 白 | 小南 | 白虎 | 他是黑暗中的光明 |
+| 空 | 大蛇丸 | 空陈 | 生命是没有意义的 |
+| 南 | 干柿鬼鲛 | 南斗 | 鲨鱼是不会说谎的 |
+| 北 | 角都 | 北斗 | 钱是不会背叛人的 |
+| 三 | 飞段 | 三台 | 邪神大人！ |
+| 玄 | 绝 | 玄武 | 妈妈…… |
+
+<img src="https://giffiles.alphacoders.com/140/14015.gif" width="560" alt="Itachi"/>
+
+### 📊 GitHub Stats
+
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uan7&theme=radical" alt="GitHub stats"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=uan7&theme=radical" alt="Repos per language"/>
+<img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=uan7&theme=radical" alt="Most commit language"/>
+
+</div>
+
+### 🎯 Currently
+
+```text
+☁️  Organization   Akatsuki · 晓
+🔭  Building       personal AI skills & workflows
+⚙️  Running        automation tasks & scheduled jobs
+🌱  Learning       AI agents, prompt engineering
+⚡  Motto          能自动化的，绝不手动
+```
+
+<div align="center">
+
+### 💬 欢迎加入晓组织 · 交流自动化与 AI 技能
+
+<img src="./assets/akatsuki-banner.svg" width="100%" alt="Akatsuki"/>
+
+</div>
