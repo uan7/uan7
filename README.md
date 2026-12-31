@@ -65,6 +65,10 @@ motto: 能自动化的，绝不手动
 
 <img src="./assets/divider.svg" width="100%" alt="divider"/>
 
+<a href="https://github.com/uan7/home"><img src="./assets/pinned.svg" width="92%" alt="Pinned missions"/></a>
+
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
+
 ### 📊 GitHub Stats
 
 <img height="200" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=uan7&theme=radical" alt="GitHub stats"/>
