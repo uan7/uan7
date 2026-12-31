@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="1200" height="60">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0d0000"/><stop offset=".5" stop-color="#e01e26"/><stop offset="1" stop-color="#0d0000"/></linearGradient>
+<g id="c"><path d="M-34 9 C-46 9 -52 1 -47 -7 C-43 -14 -34 -15 -29 -10 C-27 -21 -15 -27 -7 -22 C-1 -30 12 -30 17 -21 C27 -24 36 -17 34 -8 C44 -6 47 4 40 9 C33 14 20 12 11 14 L-18 14 C-25 12 -29 9 -34 9 Z" fill="#c8102e" stroke="#f5e9e2" stroke-width="3" stroke-linejoin="round"/></g>
+<style>.d{animation:d 18s ease-in-out infinite alternate}@keyframes d{from{transform:translateX(-24px)}to{transform:translateX(24px)}}</style></defs>
+<rect x="40" y="28" width="1120" height="3" rx="2" fill="url(#g)"/>
+<g class="d"><use href="#c" transform="translate(600,26) scale(1.15)"/></g>
+<use href="#c" transform="translate(180,28) scale(.62)" opacity=".8"/>
+<use href="#c" transform="translate(1020,28) scale(.62)" opacity=".8"/>
+</svg>
