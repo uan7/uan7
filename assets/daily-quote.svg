@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16040b"/><stop offset="1" stop-color="#33060f"/></linearGradient>
+<radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff6b5e"/><stop offset="1" stop-color="#8f0f1c"/></radialGradient>
+<g id="cloud"><path d="M-52 14 C-70 14 -80 1 -72 -11 C-66 -22 -52 -23 -45 -15 C-42 -31 -25 -40 -12 -32 C-3 -44 18 -44 25 -31 C40 -36 53 -25 50 -12 C65 -9 70 6 59 14 C49 21 30 18 17 21 L-28 21 C-39 18 -45 14 -52 14 Z" fill="#b80f24" stroke="#f7ece4" stroke-width="4" stroke-linejoin="round"/></g>
+<style>.d{animation:d 16s ease-in-out infinite alternate}@keyframes d{from{transform:translateX(-26px)}to{transform:translateX(30px)}}
+.p{animation:p 5s ease-in-out infinite;transform-origin:872px 74px}@keyframes p{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+.f{animation:f 1.6s ease-out both}@keyframes f{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:translateY(0)}}
+.tw{animation:t 3s ease-in-out infinite}@keyframes t{0%,100%{opacity:.25}50%{opacity:1}}</style></defs>
+<rect width="1000" height="300" rx="20" fill="url(#bg)" stroke="#7f1d2d" stroke-width="2"/>
+<g fill="#fff"><circle class="tw" cx="70" cy="46" r="2.2"/><circle class="tw" cx="220" cy="30" r="1.7"/><circle class="tw" cx="760" cy="36" r="1.8"/><circle class="tw" cx="940" cy="210" r="2"/></g>
+<g class="p"><circle cx="872" cy="74" r="46" fill="url(#moon)"/></g>
+<g class="d"><use href="#cloud" transform="translate(118,72)"/></g>
+<g class="d" opacity=".75"><use href="#cloud" transform="translate(884,238) scale(.8)"/></g>
+<g class="f" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
+<text x="500" y="58" font-size="21" letter-spacing="8" fill="#ff9aa2">☁️ 每日一言 · 晓</text>
+<text x="500" y="136" font-size="34" font-weight="700" fill="#ffffff"><tspan x="500" dy="0">感受痛苦吧，思考痛苦吧，接受痛苦</tspan><tspan x="500" dy="44">吧，了解痛苦吧。</tspan></text>
+<text x="500" y="252" font-size="22" fill="#ffb3b3">—— 佩恩</text>
+</g></svg>
