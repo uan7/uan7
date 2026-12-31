@@ -1,0 +1,43 @@
+name: Daily Akatsuki Quote
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-quote:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rotate daily quote
+        run: |
+          python3 - <<'PY'
+          import datetime, pathlib, re
+          quotes = [
+              ("感受痛苦吧，思考痛苦吧，接受痛苦吧，了解痛苦吧。", "佩恩"),
+              ("艺术就是爆炸！", "迪达拉"),
+              ("原谅我，佐助，这是最后一次了。", "宇智波鼬"),
+              ("我谁也不是，也不想成为任何人。", "宇智波带土"),
+              ("永恒的美才是艺术。", "赤砂之蝎"),
+              ("钱是不会背叛人的。", "角都"),
+              ("他是黑暗中的光明。", "小南"),
+              ("不了解痛苦的人，是无法了解真正的和平的。", "佩恩"),
+          ]
+          q, a = quotes[datetime.date.today().timetuple().tm_yday % len(quotes)]
+          block = f"<!-- DAILY_QUOTE_START -->\n> **「{q}」**\n>\n> —— {a}\n<!-- DAILY_QUOTE_END -->"
+          p = pathlib.Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          text = re.sub(r"<!-- DAILY_QUOTE_START -->.*?<!-- DAILY_QUOTE_END -->", block, text, flags=re.S)
+          p.write_text(text, encoding="utf-8")
+          PY
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: daily Akatsuki quote"
+          git push
