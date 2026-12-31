@@ -107,10 +107,3 @@ motto: 能自动化的，绝不手动
 
 </details>
 
-<div align="center">
-
-### 💬 欢迎加入晓组织 · 交流自动化与 AI 技能
-
-<img src="./assets/akatsuki-banner.svg" width="100%" alt="Akatsuki"/>
-
-</div>
