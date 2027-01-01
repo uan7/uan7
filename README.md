@@ -54,7 +54,7 @@ motto: 能自动化的，绝不手动
 | 玄 | 绝 | 玄武 | 妈妈…… |
 
 <!-- DAILY_GIF_START -->
-<img src="https://i.pinimg.com/originals/06/4c/bd/064cbdd5dd903fb317a97f9d364f9917.gif" width="560" alt="Akatsuki"/>
+<img src="https://media1.tenor.com/m/T9rXVL-0aXEAAAAC/akatsuki.gif" width="560" alt="Akatsuki"/>
 <!-- DAILY_GIF_END -->
 
 <img src="./assets/divider.svg" width="100%" alt="divider"/>
