@@ -8,7 +8,7 @@
 .line{stroke-dasharray:560;stroke-dashoffset:560;animation:draw 2.4s ease-out forwards}@keyframes draw{to{stroke-dashoffset:0}}</style></defs>
 <g class="float" font-family="'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">
 <text x="500" y="36" font-size="20" letter-spacing="8" fill="#ff9aa2">☁️ 每日一言 · 晓</text>
-<text x="500" y="118" font-size="38" font-weight="800" fill="url(#g)"><tspan x="500" dy="0">艺术就是爆炸！</tspan></text>
+<text x="500" y="118" font-size="38" font-weight="800" fill="url(#g)"><tspan x="500" dy="0">原谅我，佐助，这是最后一次了。</tspan></text>
 <line class="line" x1="220" y1="144" x2="780" y2="144" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
-<text x="500" y="222" font-size="22" fill="#ffb3b3">—— 迪达拉</text>
+<text x="500" y="222" font-size="22" fill="#ffb3b3">—— 宇智波鼬</text>
 </g></svg>
